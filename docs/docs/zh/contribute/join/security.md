@@ -1,11 +1,24 @@
 # 安全
 
-Apache Software Foundation在消除其软件项目中的安全性问题方面采取严格的立场。 Apache DolphinScheduler也非常关注与其功能有关的安全性问题。
+Apache 软件基金会对其软件项目中的安全问题采取严格的态度。Apache DolphinScheduler 同样非常重视与其功能相关的安全问题。
 
-如果您对DolphinScheduler的安全性有疑虑，或者发现了漏洞或潜在威胁，请发送邮件至[security@apache.org]，与Apache安全团队联系。 请在电子邮件中将项目名称指定为DolphinScheduler，并提供相关问题或潜在威胁的描述。 还敦促您推荐重现和复制问题的方法。 在评估和分析调查结果之后，apache安全团队和DolphinScheduler社区将与您联系。
+## 安全报告
 
-在公共领域公开该安全电子邮件之前，请注意在安全电子邮件中报告该安全问题。
+如果您在 DolphinScheduler 中发现漏洞或潜在威胁，请**私下**向 DolphinScheduler 安全团队报告：
 
-## 注意
+**邮箱:** [security@dolphinscheduler.apache.org](mailto:security@dolphinscheduler.apache.org)  
 
-在您提交之前，请先按照Apache DolphinScheduler[安全模型](https://github.com/apache/dolphinscheduler/tree/dev/docs/docs/zh/contribute/join/security-model.md)检查该问题是否属于安全漏洞。
+报告时，请提供：  
+- 问题或潜在威胁的清晰描述  
+- 如果可能，重现该问题的步骤  
+- 在邮件主题中注明项目名称（`DolphinScheduler`）  
+
+DolphinScheduler 社区和 Apache 安全团队将在评估和分析后对您的报告做出回应。
+
+**重要提示:** 在通过安全邮箱报告之前，请勿在公共领域公开安全问题。
+
+## 其他资源
+
+- [Apache DolphinScheduler 安全模型](https://github.com/apache/dolphinscheduler/tree/dev/docs/docs/zh/contribute/join/security-model.md) – 指导您检查某个问题是否属于安全漏洞。  
+
+- [Apache 安全流程](https://www.apache.org/security/committers.html) – Apache 安全团队处理安全报告的流程。
